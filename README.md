@@ -55,3 +55,9 @@ Run both Back-end & Front-end in one place:
 mvn spring-boot:run
 ```
 
+
+## Project hygiene
+
+- [Contributing](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+- [License](LICENSE)
